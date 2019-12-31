@@ -27,6 +27,19 @@
 * `creator_id` references `users`
 * index on `creator_id`
 
+# `Lists`
+
+| column name   | data type     | details|
+| ------------- |:-------------:|:------|
+| `id` | integer | not null, primary key |
+| `title` | string | not null |
+| `board_id` | integer | not null,  indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `board_id` references `boards`
+* index on `board_id`
+
 # `Cards`
 
 | column name   | data type     | details|
@@ -57,19 +70,6 @@
 * `card_id` references `cards`
 * index on `author_id`
 * index on `card_id`
-
-# `Lists`
-
-| column name   | data type     | details|
-| ------------- |:-------------:|:------|
-| `id` | integer | not null, primary key |
-| `title` | string | not null |
-| `board_id` | integer | not null,  indexed, foreign key |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-
-* `board_id` references `boards`
-* index on `board_id`
 
 # `BoardMemberships`
 
