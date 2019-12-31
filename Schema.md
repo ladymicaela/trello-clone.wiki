@@ -1,4 +1,4 @@
-# `Users`
+# `users`
 
 | column name   | data type     | details|
 | ------------- |:-------------:|:------|
@@ -14,7 +14,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-# `Boards`
+# `boards`
 
 | column name   | data type     | details|
 | ------------- |:-------------:|:------|
@@ -27,7 +27,7 @@
 * `creator_id` references `users`
 * index on `creator_id`
 
-# `Lists`
+# `lists`
 
 | column name   | data type     | details|
 | ------------- |:-------------:|:------|
@@ -40,7 +40,7 @@
 * `board_id` references `boards`
 * index on `board_id`
 
-# `Cards`
+# `cards`
 
 | column name   | data type     | details|
 | ------------- |:-------------:|:------|
@@ -55,7 +55,7 @@
 * `list_id` references `lists`
 * index on `list_id`
 
-# `Comments`
+# `comments`
 
 | column name   | data type     | details|
 | ------------- |:-------------:|:------|
@@ -71,7 +71,7 @@
 * index on `author_id`
 * index on `card_id`
 
-# `Board_Memberships`
+# `board_memberships`
 
 | column name   | data type     | details|
 | ------------- |:-------------:|:------|
