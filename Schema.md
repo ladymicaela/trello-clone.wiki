@@ -1,6 +1,5 @@
 # `Users`
 
-
 | column name   | data type     | details|
 | ------------- |:-------------:|:------|
 | `id` | integer | not null, primary key |
@@ -14,3 +13,41 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+
+# `Boards`
+
+| column name   | data type     | details|
+| ------------- |:-------------:|:------|
+| `id` | integer | not null, primary key |
+| `title` | string | not null |
+| `owner_id` | integer | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `owner_id` references `users`
+* index on `owner_id`
+
+# `Cards`
+
+| column name   | data type     | details|
+| ------------- |:-------------:|:------|
+| `id` | integer | not null, primary key |
+| `title` | string | not null |
+| `description` | string | not null |
+| `list_id` | integer | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `list_id` references `lists`
+
+# `Lists`
+
+| column name   | data type     | details|
+| ------------- |:-------------:|:------|
+| `id` | integer | not null, primary key |
+| `title` | string | not null |
+| `board_id` | integer | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `board_id` references `boards`
