@@ -20,7 +20,7 @@
 | ------------- |:-------------:|:------|
 | `id` | integer | not null, primary key |
 | `title` | string | not null |
-| `owner_id` | integer | not null |
+| `owner_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -34,11 +34,13 @@
 | `id` | integer | not null, primary key |
 | `title` | string | not null |
 | `description` | string | not null |
-| `list_id` | integer | not null |
+| `due_date` | datetime |       |
+| `list_id` | integer | not null,  indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `list_id` references `lists`
+* index on `list_id`
 
 # `Lists`
 
@@ -46,19 +48,20 @@
 | ------------- |:-------------:|:------|
 | `id` | integer | not null, primary key |
 | `title` | string | not null |
-| `board_id` | integer | not null |
+| `board_id` | integer | not null,  indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `board_id` references `boards`
+* index on `board_id`
 
 # `BoardMemberships`
 
 | column name   | data type     | details|
 | ------------- |:-------------:|:------|
 | `id` | integer | not null, primary key |
-| `board_id` | integer | not null |
-| `member_id` | integer | not null|
+| `board_id` | integer | not null, indexed, foreign key |
+| `member_id` | integer | not null, indexed, foreign key|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
