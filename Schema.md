@@ -51,3 +51,17 @@
 | `updated_at` | datetime | not null |
 
 * `board_id` references `boards`
+
+# `BoardMemberships`
+
+| column name   | data type     | details|
+| ------------- |:-------------:|:------|
+| `id` | integer | not null, primary key |
+| `board_id` | integer | not null |
+| `member_id` | integer | not null|
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `board_id` references `boards`
+* `member_id` references `users`
+* index on [:board_id, :member_id], unique: true
