@@ -71,7 +71,7 @@
 * index on `author_id`
 * index on `card_id`
 
-# `BoardMemberships`
+# `Board_Memberships`
 
 | column name   | data type     | details|
 | ------------- |:-------------:|:------|
