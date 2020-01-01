@@ -6,16 +6,19 @@
         id: 1,
         title: "FSP",
         creatorId: 9,
+        listIds: [7, 15, 8]
       },
       2: {
         id: 2,
         title: "MERN Stack",
         creatorId: 25,
+        listIds: [17, 25, 18]
       },
       3: {
         id: 3,
         title: "JavaScript Project",
         creatorId: 11,
+        listIds: [4, 9, 23]
       }
     },
     users: {
@@ -47,6 +50,18 @@
         id: 8,
         title: "Done",
         cardIds: [5, 14, 23, 28]
+      }
+    },
+    cards: {
+      2: {
+        id: 2,
+        title: "make sample state",
+        dueDate: 01-02-20
+      },
+      14: {
+        id: 14,
+        title: "make schema",
+        description: "write out db tables, columns, and constraints"
       }
     },
     boardMemberships: {
