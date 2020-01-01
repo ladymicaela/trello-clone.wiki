@@ -1,0 +1,57 @@
+{
+  entities: {
+    boards: {
+      1: {
+        id: 1,
+        title: "FSP",
+        creatorId: 9,
+      },
+      2: {
+        id: 2,
+        title: "MERN Stack",
+        creatorId: 25,
+      },
+      3: {
+        id: 3,
+        title: "JavaScript Project",
+        creatorId: 11,
+      }
+    },
+    users: {
+      9: {
+        id: 11,
+        username: "lady_micaela",
+        boardMembershipIds: [1, 2, 3]      
+      },
+      25: {
+        id: 25,
+        username: "baby_yoda",
+        boardMembershipIds: [2,3]
+      }
+    },
+    boardMemberships: {
+      10: {
+        boardId: 1,
+        memberId: 9,
+      },
+      11: {
+        boardId: 2,
+        memberId: 9,
+      },
+      12: {
+        boardId: 3,
+        memberId: 9,
+      },
+    }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    cardForm: ["Card title cannot be blank"],
+    listForm: ["List title cannot be blank"],
+    commentForm: ["Comment body cannot be blank"]
+  },
+  session: { currentUserId: 9 }
+}
