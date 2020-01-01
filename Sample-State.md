@@ -20,14 +20,33 @@
     },
     users: {
       9: {
-        id: 11,
+        id: 9,
         username: "lady_micaela",
-        boardMembershipIds: [1, 2, 3]      
+        boardMembershipIds: [1, 2, 3] ,
+        commentIds: [5,7]
       },
       25: {
         id: 25,
         username: "baby_yoda",
-        boardMembershipIds: [2,3]
+        boardMembershipIds: [2,3],
+        commentIds: [1,2]
+      }
+    },
+    lists: {
+      7: {
+        id: 7,
+        title: "Things to Do",
+        cardIds: [10, 21, 13] 
+      },
+      15: {
+        id: 15,
+        title: "Doing",
+        cardIds: [2, 6]
+      },
+       8: {
+        id: 8,
+        title: "Done",
+        cardIds: [5, 14, 23, 28]
       }
     },
     boardMemberships: {
