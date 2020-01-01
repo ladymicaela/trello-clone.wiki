@@ -30,7 +30,7 @@
       },
       25: {
         id: 25,
-        username: "baby_yoda",
+        username: "brighteyes",
         boardMembershipIds: [2,3],
         commentIds: [1,2]
       }
@@ -56,12 +56,26 @@
       2: {
         id: 2,
         title: "make sample state",
-        dueDate: 01-02-20
+        dueDate: "01-02-20"
       },
       14: {
         id: 14,
         title: "make schema",
         description: "write out db tables, columns, and constraints"
+      }
+    },
+    comments: {
+      1: {
+        id: 1,
+        body: "once sample state is done, make sure to check in with project advisor"
+      },
+      5: {
+        id: 5,
+        body: "note to self: card due dates are optional"
+      },
+       7: {
+        id: 7,
+        body: "note to self: card descriptions are optional"
       }
     },
     boardMemberships: {
