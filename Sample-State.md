@@ -63,13 +63,15 @@
         id: 2,
         title: "make sample state",
         listId: 15,
+        description: "",
         dueDate: "01-02-20"
       },
       14: {
         id: 14,
         title: "make schema",
         listId: 8,
-        description: "write out db tables, columns, and constraints"
+        description: "write out db tables, columns, and constraints",
+        dueDate: ""
       }
     },
     comments: {
