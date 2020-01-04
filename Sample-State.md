@@ -5,57 +5,44 @@
       1: {
         id: 1,
         title: "FSP",
-        creatorId: 9,
-        listIds: [7, 15, 8],
-        cardIds: [3, 13, 27, 31, 42]
+        creatorId: 9
       },
       2: {
         id: 2,
         title: "MERN Stack",
-        creatorId: 25,
-        listIds: [17, 25, 18],
-        cardIds: [2, 7, 16, 53, 38]
+        creatorId: 25
       },
       3: {
         id: 3,
         title: "JavaScript Project",
-        creatorId: 11,
-        listIds: [4, 9, 23],
-        cardIds: [41, 45, 46, 51]
+        creatorId: 11
       }
     },
     users: {
       9: {
         id: 9,
-        username: "lady_micaela",
-        boardMembershipIds: [1, 2, 3] ,
-        commentIds: [5,7]
+        username: "lady_micaela"
       },
       25: {
         id: 25,
-        username: "brighteyes",
-        boardMembershipIds: [2,3],
-        commentIds: [1,2]
+        username: "brighteyes"
       }
     },
     lists: {
       7: {
         id: 7,
         title: "Things to Do",
-        boardId: 1,
-        cardIds: [10, 21, 13] 
+        boardId: 1
       },
       15: {
         id: 15,
         title: "Doing",
-        boardId: 1,
-        cardIds: [2, 6]
+        boardId: 1
       },
        8: {
         id: 8,
         title: "Done",
-        boardId: 1,
-        cardIds: [5, 14, 23, 28]
+        boardId: 1
       }
     },
     cards: {
