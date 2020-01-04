@@ -19,8 +19,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `BoardIndexItem`
 * `/board/:boardId`
   * `ListIndex`
-    * `CardIndex`
-* `/card/:cardId`
+    *`ListIndexItem`
+      * `CardIndex`
+* `/board/:boardId/:cardId`
   * `CardIndexItem`
 * `/users/:userId`
   * `ProfileComponent`
