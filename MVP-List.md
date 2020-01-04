@@ -13,13 +13,16 @@ R2DToDo, (a Trello clone), is a workflow management application that allows user
 * Logged in users can create lists and cards
 * Users can view lists and cards
 * Logged in users can edit existing lists and cards
-### **5. Sharing Boards**
+### **5. Drag and Drop**
+* Logged in users can rearrange lists by dragging and dropping on a board
+* Logged in users can move cards by dragging and dropping between lists
+### **6. Sharing Boards**
 * Logged in users can share boards
 * Users can view boards that have been shared with them
-### **6. Comments and Due Dates**
+### **7. Comments and Due Dates**
 * Logged in users can leave comments
 * Users can view comments
 * Logged in users can add due dates to cards
 * Logged in users can view due dates
-### **7. Production README**
+### **8. Production README**
 
