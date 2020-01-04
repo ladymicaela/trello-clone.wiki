@@ -97,3 +97,5 @@
 * `board_id` references `boards`
 * `member_id` references `users`
 * index on `[:board_id, :member_id], unique: true`
+* belongs_to `member`
+* belongs_to `board`
