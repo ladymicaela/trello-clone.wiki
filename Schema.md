@@ -30,6 +30,8 @@
 * index on `creator_id`
 * belongs_to `creator`
 * has_many `members` through `board_memberships`
+* has_many `lists`
+* has_many `cards` through `lists`
 
 # `lists`
 
@@ -43,6 +45,8 @@
 
 * `board_id` references `boards`
 * index on `board_id`
+* belongs_to `board`
+* has_many `cards`
 
 # `cards`
 
@@ -58,6 +62,9 @@
 
 * `list_id` references `lists`
 * index on `list_id`
+* belongs_to `list`
+* belongs_to `board` through `list`
+* has_many `comments`
 
 # `comments`
 
@@ -74,6 +81,8 @@
 * `card_id` references `cards`
 * index on `author_id`
 * index on `card_id`
+* belongs_to `author`
+* belongs_to `card`
 
 # `board_memberships`
 
