@@ -94,7 +94,9 @@
     }
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    modal://defaults to null, will be set to a string representing which component to show
+  }
   },
   errors: {
     login: ["Incorrect username/password combination"],
