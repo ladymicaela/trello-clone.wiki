@@ -99,7 +99,7 @@
   }
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Incorrect username/password combination"],
     cardForm: ["Card title cannot be blank"],
     listForm: ["List title cannot be blank"],
     commentForm: ["Comment body cannot be blank"]
