@@ -18,7 +18,7 @@
         creatorId: 11
       }
     },
-    users: {
+    members: {
       9: {
         id: 9,
         username: "lady_micaela"
