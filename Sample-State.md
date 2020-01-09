@@ -100,9 +100,10 @@
   },
   errors: {
     session: ["Incorrect username/password combination"],
-    cardForm: ["Card title cannot be blank"],
-    listForm: ["List title cannot be blank"],
-    commentForm: ["Comment body cannot be blank"]
+    boardErrors: ["Board title cannot be blank"],
+    cardErrors: ["Card title cannot be blank"],
+    listErrors: ["List title cannot be blank"],
+    commentErrors: ["Comment body cannot be blank"]
   },
   session: { currentUserId: 9 }
 }
