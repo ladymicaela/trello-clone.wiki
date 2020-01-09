@@ -40,6 +40,7 @@
 | `id` | integer | not null, primary key |
 | `title` | string | not null |
 | `board_id` | integer | not null,  indexed, foreign key |
+| `card_order` | array |  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
