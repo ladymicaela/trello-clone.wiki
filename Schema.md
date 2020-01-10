@@ -59,11 +59,13 @@
 | `description` | string |  |
 | `due_date` | datetime |       |
 | `list_id` | integer | not null,  indexed, foreign key |
+| `list_order` | integer | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `list_id` references `lists`
 * index on `list_id`
+* index on `list_order`
 * belongs_to `list`
 * belongs_to `board` through `list`
 * has_many `comments`
