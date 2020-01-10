@@ -46,7 +46,7 @@
 
 * `board_id` references `boards`
 * index on `board_id`
-* index on `[:board_id, :board_order], unique: true`
+* index on `[:board_order, :board_id], unique: true`
 * belongs_to `board`
 * has_many `cards`
 
@@ -65,7 +65,7 @@
 
 * `list_id` references `lists`
 * index on `list_id`
-* index on `[:list_id, :list_order], unique: true`
+* index on `[:list_order, :list_id], unique: true`
 * belongs_to `list`
 * belongs_to `board` through `list`
 * has_many `comments`
