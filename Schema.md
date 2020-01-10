@@ -40,12 +40,13 @@
 | `id` | integer | not null, primary key |
 | `title` | string | not null |
 | `board_id` | integer | not null,  indexed, foreign key |
-| `card_order` | array |  |
+| `board_order` | integer | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `board_id` references `boards`
 * index on `board_id`
+* index on `order`
 * belongs_to `board`
 * has_many `cards`
 
