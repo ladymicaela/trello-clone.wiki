@@ -67,7 +67,6 @@
 * index on `list_id`
 * index on `[:order, :list_id], unique: true`
 * belongs_to `list`
-* belongs_to `board` through `list`
 * has_many `comments`
 
 # `comments`
