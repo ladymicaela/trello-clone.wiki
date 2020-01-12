@@ -56,7 +56,7 @@
 | ------------- |:-------------:|:------|
 | `id` | integer | not null, primary key |
 | `title` | string | not null |
-| `description` | string |  |
+| `description` | text |  |
 | `due_date` | date |       |
 | `list_id` | integer | not null,  indexed, foreign key |
 | `order` | integer | not null, indexed |
