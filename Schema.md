@@ -57,7 +57,7 @@
 | `id` | integer | not null, primary key |
 | `title` | string | not null |
 | `description` | string |  |
-| `due_date` | datetime |       |
+| `due_date` | date |       |
 | `list_id` | integer | not null,  indexed, foreign key |
 | `order` | integer | not null, indexed |
 | `created_at` | datetime | not null |
